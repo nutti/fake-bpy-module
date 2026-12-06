@@ -22,6 +22,20 @@
 
       :type: bool
 
+   .. classmethod:: append(draw_func)
+
+   .. classmethod:: prepend(draw_func)
+
+   .. classmethod:: remove(draw_func)
+
+.. class:: Header
+
+   .. classmethod:: append(draw_func)
+
+   .. classmethod:: prepend(draw_func)
+
+   .. classmethod:: remove(draw_func)
+
 .. class:: Operator
 
    .. attribute:: is_registered
