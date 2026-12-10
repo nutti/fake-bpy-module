@@ -88,7 +88,7 @@ REGEX_MATCH_DESCRIPTION_ENUMERATOR_IN = re.compile(r"^Enumerator in `(.*)`")
 _REGEX_DATA_TYPE_OPTION_STR = re.compile(r"\(([a-zA-Z, ]+?)\)$")
 _REGEX_DATA_TYPE_OPTION_END_WITH_NONE = re.compile(r"or None$")
 _REGEX_DATA_TYPE_OPTION_OPTIONAL = re.compile(r"(^|^An |\()[oO]ptional(\s|\))")
-_REGEX_DATA_TYPE_STARTS_WITH_COLLECTION = re.compile(r"^(list|tuple|dict)")
+_REGEX_DATA_TYPE_STARTS_WITH_COLLECTION = re.compile(r"^(list|tuple|dict|collections\.abc\.Sequence)")  # noqa: E501
 _REGEX_DATA_TYPE_MODIFIER_TYPES = re.compile(r"^(Iterable|Sequence|Callable|list|dict|tuple|type|set)?\[(.+)\]$")  # noqa: E501
 _REGEX_DATA_TYPE_LITERALS_TYPE = re.compile(r"^Literal\[(.+)\]$")
 _REGEX_DATA_TYPE_LITERALS_WITH_BACK_QUOTE_TYPE = re.compile(r"^Literal\[`(.+)`\]$")  # noqa: E501
@@ -751,6 +751,9 @@ class DataTypeRefiner(TransformerBase):
                 option_results.extend(r.attributes["option"].split(","))
 
             # list object will not be None.
+            # Since Blender 5.1, the documents describe sequences such as
+            # bpy.types.Context.selected_objects with the Python typing
+            # syntax, so collections.abc.Sequence is handled in the same way.
             if (variable_kind in ('CLS_ATTR', 'CONST') and
                     "never none" not in option_results):
                 if _REGEX_DATA_TYPE_STARTS_WITH_COLLECTION.match(r.to_string()):

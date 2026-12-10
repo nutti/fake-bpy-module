@@ -78,3 +78,13 @@
       :arg arg_1: option_description_method_1 arg_1 description (optional)
       :type arg_1: int
 
+
+.. class:: Context
+
+   .. attribute:: sequence_attr
+
+      :type: Sequence[:class:`RefinedClassA`]
+
+   .. attribute:: list_attr
+
+      :type: list[:class:`RefinedClassA`]
