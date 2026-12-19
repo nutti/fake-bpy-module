@@ -219,3 +219,30 @@
                 <return>
                     <description>
                     <data-type-list>
+    <class>
+        <name>
+            Context
+        <description>
+        <base-class-list>
+        <attribute-list>
+            <attribute>
+                <name>
+                    sequence_attr
+                <description>
+                <data-type-list>
+                    <data-type option="never none">
+                        collections.abc.Sequence[
+                        <class-ref>
+                            bpy.types.RefinedClassA
+                        ]
+            <attribute>
+                <name>
+                    list_attr
+                <description>
+                <data-type-list>
+                    <data-type option="never none">
+                        list[
+                        <class-ref>
+                            bpy.types.RefinedClassA
+                        ]
+        <function-list>
