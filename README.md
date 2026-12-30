@@ -166,3 +166,5 @@ Support via [GitHub Sponsors](https://github.com/sponsors/nutti)
 * [**@UnknownLITE**](https://github.com/UnknownLITE)
 * [**@emmanuel-ferdman**](https://github.com/emmanuel-ferdman)
 * [**@taway1450**](https://github.com/taway1450)
+* [**@NYDJustin**](https://github.com/NYDJustin)
+* **@jackpenna7-lab**

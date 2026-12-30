@@ -2,7 +2,24 @@
 
 # Change Log
 
-## [Unreleased](https://github.com/nutti/fake-bpy-module/compare/20260730...main)
+## [Unreleased](https://github.com/nutti/fake-bpy-module/compare/20261230...main)
+
+<!-- markdownlint-disable-next-line MD013 -->
+## [20261230](https://github.com/nutti/fake-bpy-module/compare/20260730...20261230) - 2026.12.30
+
+### Updated Features
+
+* Support fake-bpy-module-5.3
+
+### Other Updates
+
+* Fix bugs
+
+### Contributors
+
+* [**@Andrej730**](https://github.com/Andrej730)
+* [**@NYDJustin**](https://github.com/NYDJustin)
+* **@jackpenna7-lab**
 
 <!-- markdownlint-disable-next-line MD013 -->
 ## [20260730](https://github.com/nutti/fake-bpy-module/compare/20260128...20260730) - 2026.7.30
